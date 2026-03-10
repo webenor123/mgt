@@ -1,0 +1,6 @@
+[dotenv@17.3.1] injecting env (7) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+🚀 Starting Email Test...
+Using Region: us-east-1
+Sending from: digital@webenor.com
+Email sent successfully: 0100019cd68f0bf0-222230c3-536a-41fe-8308-b2fa3f0eeee1-000000
+✅ SUCCESS! Email sent. Message ID: 0100019cd68f0bf0-222230c3-536a-41fe-8308-b2fa3f0eeee1-000000

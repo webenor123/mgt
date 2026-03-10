@@ -1,0 +1,8 @@
+[dotenv@17.3.1] injecting env (7) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+1. Sending to Sender (digital@webenor.com)...
+Email sent successfully: 0100019cd6913ab6-b4cdb5c7-52f2-40e7-afe0-da175be1f4a6-000000
+✅ A Sent
+
+2. Sending to Target (aman@webenor.co)...
+Email sent successfully: 0100019cd6913c36-18fc76fe-f099-4b14-8516-b17f04a017e0-000000
+✅ B Sent
